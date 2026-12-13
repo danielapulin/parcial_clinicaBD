@@ -97,3 +97,4 @@ CREATE USER 'paciente_user'@'%' IDENTIFIED BY 'PacienteClave2026!';
 GRANT SELECT ON clinica_privada.Turno TO 'paciente_user'@'%';
 
 FLUSH PRIVILEGES;
+
